@@ -4,3 +4,7 @@ bin/testTableEntry: testTableEntry.cpp TableEntry.h
 
 clean:
 	rm -rf *.o *.gch *.pch bin
+
+bin/testHashTable: testHashTable.cpp HashTable.h
+	mkdir -p bin
+	g++ -o bin/testHashTable testHashTable.cpp
